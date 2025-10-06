@@ -1,0 +1,57 @@
+html,
+body,
+#app {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+@font-face {
+  font-family: 'screener';
+  src: url('/assets/fonts/screener-400.woff') format('woff');
+}
+
+*::-webkit-scrollbar {
+  width: 4px;
+}
+*::-webkit-scrollbar-track {
+  background: transparent;
+  border-radius: 0px;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: #0d4d45;
+  border-radius: 0px;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background: #0d4d45;
+}
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #0d4d45 transparent;
+  scrollbar-gutter: stable;
+}
+.roll-enter-active,
+.roll-leave-active {
+  transition:
+    transform 0.3s ease,
+    opacity 0.3s ease;
+  transform-origin: top;
+}
+.roll-enter {
+  transform: rotateX(-90deg);
+  opacity: 0;
+}
+.roll-enter-to {
+  transform: rotateX(0deg);
+  opacity: 1;
+}
+.roll-leave {
+  transform: rotateX(0deg);
+  opacity: 1;
+}
+.roll-leave-to {
+  transform: rotateX(-90deg);
+  opacity: 0;
+}
